@@ -1,0 +1,28 @@
+# Arducam ROS 2 Configuration File
+# This file contains both Environment Variables and ROS 2 Node Parameters.
+
+# 1. Docker & ROS Environment Variables
+env_vars:
+  ros__parameters:
+    ROS_DOMAIN_ID: 20
+
+# 2. Camera Node Parameters (usb_cam)
+# You can change the resolution, framerate, brightness, and other V4L2 controls here.
+/**:
+  ros__parameters:
+    image_width: 4208
+    image_height: 3120
+    framerate: 5.0
+    brightness: 0
+    pixel_format: "yuyv"
+
+    # You can uncomment and modify these values if you need manual control:
+    # contrast: 10
+    # saturation: 10
+    # gain: 100
+    auto_exposure: 3 # 1: Manual, 3: Auto
+    # exposure_absolute: 5    # Only works if auto_exposure is 1
+    auto_focus: true # false: Manual, true: Auto
+    # focus_absolute: 210     # Only works if auto_focus is false
+    auto_white_balance: true # false: Manual, true: Auto
+    # white_balance_temperature: 2498

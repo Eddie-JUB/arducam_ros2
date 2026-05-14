@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<profiles xmlns="http://eprosima.com/XMLSchemas/fastRTPS_Profiles">
+    <transport_descriptors>
+        <transport_descriptor>
+            <transport_id>shm_transport</transport_id>
+            <type>SHM</type>
+            <maxMessageSize>104857600</maxMessageSize>
+            <segment_size>104857600</segment_size>
+        </transport_descriptor>
+    </transport_descriptors>
+    <participant profile_name="shm_profile" is_default_profile="true">
+        <rtps>
+            <userTransports>
+                <transport_id>shm_transport</transport_id>
+            </userTransports>
+            <useBuiltinTransports>false</useBuiltinTransports>
+        </rtps>
+    </participant>
+</profiles>
